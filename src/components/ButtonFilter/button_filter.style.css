@@ -1,0 +1,9 @@
+.button_filter {
+   background-color: transparent;
+   color: #FFFFFF;
+   border: none;
+   border: 1px solid #2C415C;
+   border-radius: 10px;
+   padding: 1em 1.5em;
+   cursor: pointer;
+}

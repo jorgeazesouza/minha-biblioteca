@@ -1,0 +1,12 @@
+.search {
+   background-color: #2C415C;
+   color: #FFFFFF;
+   border: none;
+   border-radius: 20px;
+   padding: 10px;
+   width: 30em;
+}
+
+.search::placeholder {
+   color: #FFFFFF;
+}
