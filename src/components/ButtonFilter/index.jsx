@@ -1,8 +1,12 @@
 import './button_filter.style.css'
 
-export function ButtonFilter({ children }) {
+export function ButtonFilter({ children, isActive, onClick }) {
    return(
-      <button className="filter_item">
+      <button 
+         type="button"
+         onClick={onClick}
+         className={`filter_item ${isActive ? "active" : ""}`}
+      >
          { children }
       </button>
    )

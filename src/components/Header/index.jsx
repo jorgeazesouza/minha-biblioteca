@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import './header.style.css'
 
 import { AddBooks } from '../AddBooks'
@@ -5,29 +6,16 @@ import { ButtonFilter } from '../ButtonFilter'
 import { Logo } from '../Logo'
 import { Search } from '../Search'
 
-const buttonFilter = document.querySelectorAll('.filter_item')
-
-buttonFilter.forEach(button => console.log(button.textContent))
+const FILTER_BUTTONS = [
+   { id: 1, name: 'Todos' },
+   { id: 2, name: 'Lidos' },
+   { id: 3, name: 'Lendo' },
+   { id: 4, name: 'Quero Ler'}
+]
 
 export function Header() {
-   const buttons = [
-      {
-         id: 1,
-         name: 'Todos'
-      },
-      {
-         id: 2,
-         name: 'Lidos'
-      },
-      {
-         id: 3,
-         name: 'Lendo'
-      },
-      {
-         id: 4,
-         name: 'Quero Ler'
-      }
-   ]
+   // Começa com o id: 1 ("Todos") ativo por padrão
+   const [activeFilterId, setActiveFilterId] = useState(1)
 
    return(
       <section className="header">
@@ -38,9 +26,15 @@ export function Header() {
             placeholder="Buscar por título, autor ou gênero..."
          />
          <div className="container_filter">
-            {buttons.map(function (button) {
-               return( 
-                  <ButtonFilter key={button.id}>
+            {FILTER_BUTTONS.map((button) => {
+               const isActive = activeFilterId === button.id
+
+               return (
+                  <ButtonFilter
+                     key={button.id}
+                     isActive={isActive}
+                     onClick={() => setActiveFilterId(button.id)}   
+                  >
                      {button.name}
                   </ButtonFilter>
                )
