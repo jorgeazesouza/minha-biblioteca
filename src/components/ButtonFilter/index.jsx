@@ -2,7 +2,7 @@ import './button_filter.style.css'
 
 export function ButtonFilter({ children }) {
    return(
-      <button className="button_filter">
+      <button className="filter_item">
          { children }
       </button>
    )

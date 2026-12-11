@@ -6,7 +6,12 @@
    padding: 1em 2em;
 }
 
-.button {
+.container_filter {
    display: flex;
    gap: 14px;
+}
+
+.active {
+   background-color: #1A79F4;
+   color: #FFFFFF;
 }

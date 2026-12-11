@@ -1,0 +1,12 @@
+.button {
+   background-color: #1A79F4;
+   color: #FFFFFF;
+   border: none;
+   border-radius: 10px;
+   cursor: pointer;
+   padding: 1em 1.5em;
+}
+
+.button:active {
+   background-color: #3b8bf3;
+}
