@@ -1,4 +1,7 @@
 .button {
+   display: flex;
+   align-items: center;
+   gap: 5px;
    background-color: #1A79F4;
    color: #FFFFFF;
    border: none;
