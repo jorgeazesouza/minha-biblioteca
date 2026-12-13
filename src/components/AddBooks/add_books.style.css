@@ -1,6 +1,7 @@
 .button {
    display: flex;
    align-items: center;
+   justify-content: center;
    gap: 5px;
    background-color: #1A79F4;
    color: #FFFFFF;
@@ -8,6 +9,8 @@
    border-radius: 10px;
    cursor: pointer;
    padding: 1em 1.5em;
+   box-sizing: border-box;
+   width: 90%;
 }
 
 .button:active {

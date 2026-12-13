@@ -21,11 +21,11 @@ export function Header() {
       <section className="header">
          <Logo/>
          <Search 
-            id="search"
+            id="search_input"
             type="text"
             placeholder="Buscar por título, autor ou gênero..."
          />
-         <div className="container_filter">
+         <div className="button_filter">
             {FILTER_BUTTONS.map((button) => {
                const isActive = activeFilterId === button.id
 
@@ -40,7 +40,9 @@ export function Header() {
                )
             })}
          </div>
-         <AddBooks>Adicionar Livro</AddBooks>
+         <div className="button_add_books">
+            <AddBooks>Adicionar Livro</AddBooks>
+         </div>
       </section>
    )
 }

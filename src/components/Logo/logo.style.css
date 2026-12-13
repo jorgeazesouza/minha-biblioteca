@@ -1,15 +1,15 @@
 .logo {
    display: flex;
-   flex-direction: row;
+   background-color: #132134;
    gap: 1em;
+   padding: 1em;
 }
 
 .logo_title {
-   display: flex;
    color: #FFFFFF;
    font-size: 20px;
 }
 
 .logo_title-strong {
-   color: #0F7BF7;
+   color: #0D7EF8;
 }
