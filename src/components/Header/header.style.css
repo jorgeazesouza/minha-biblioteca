@@ -1,17 +1,23 @@
 .header {
    display: flex;
-   align-items: center;
-   justify-content: space-between;
-   background-color: #132339;
-   padding: 1em 2em;
+   flex-direction: column;
+   gap: 1em;
 }
 
-.container_filter {
+.button_filter {
    display: flex;
-   gap: 14px;
+   justify-content: space-evenly;
 }
 
 .active {
    background-color: #1A79F4;
    color: #FFFFFF;
+}
+
+.button_add_books {
+   display: flex;
+   justify-content: center;
+   margin: 0 auto;
+   box-sizing: border-box;
+   width: 100%;
 }
