@@ -1,0 +1,18 @@
+.title {
+   padding: 1em;
+   display: flex;
+   align-items: flex-start;
+   gap: 10px;
+}
+
+.title_item {
+   color: #122238;
+}
+
+.title_item-subtitle {
+   font-size: 20px;
+}
+
+.title_item-p {
+   font-size: 12px;
+}
